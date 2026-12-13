@@ -1,0 +1,23 @@
+
+# Your excluded script
+my_first_gui.py
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Environment variables & secret keys
+.env
+
+# Editor & OS clutter
+.vscode/
+.DS_Store
+*~
